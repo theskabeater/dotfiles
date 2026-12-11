@@ -30,13 +30,13 @@ vim.o.smartcase = true
 
 -- editing
 vim.o.backup = false
-vim.o.clipboard = "unnamedplus"
 vim.o.diffopt = "vertical"
 vim.o.mouse = "a"
 vim.o.updatetime = 100
 vim.o.writebackup = false
 vim.opt.iskeyword:append({ "@-@", "$" })
 vim.opt.shortmess:append("c")
+vim.opt.clipboard = "unnamed,unnamedplus"
 
 --------------------------------------------------------------------------------
 -- Filetypes
